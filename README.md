@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I’m William Ting
 
-<!--
-**kyubiu/kyubiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧠 About Me
+- Full Stack Developer & AI/Blockchain Specialist with 5+ years of experience.
+- Passionate about turning ideas into scalable web & AI-driven solutions.
+- Experienced across eCommerce, SaaS, and real estate sectors.
 
-Here are some ideas to get you started:
+## 🧰 Tech Stack
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS  
+**Backend:** Node.js, Express, Python (Django/FastAPI)  
+**AI/ML:** OpenAI, TensorFlow, LangChain, Hugging Face  
+**Blockchain:** Solidity, Web3.js, Ether.js  
+**Databases:** PostgreSQL, MongoDB, Redis  
+**DevOps:** Docker, AWS, GitHub Actions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐️ *"Code with purpose. Build with intelligence."*
